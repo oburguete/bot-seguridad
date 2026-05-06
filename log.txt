@@ -1,0 +1,9 @@
+2026-04-28 21:24:33.487687 - OK - https://www.google.com - Tiempo: 0.54s
+2026-04-28 21:35:34.310079 - OK - https://www.google.com - Tiempo: 0.55s
+2026-04-28 21:36:34.834099 - OK - https://www.google.com - Tiempo: 0.52s
+2026-04-28 21:37:35.257587 - OK - https://www.google.com - Tiempo: 0.42s
+2026-04-28 21:38:35.713598 - OK - https://www.google.com - Tiempo: 0.45s
+2026-04-28 21:41:37.868163 - 2026-04-28 21:41:37 - OK - https://www.google.com - Tiempo: 0.41s
+2026-04-28 21:42:38.320270 - 2026-04-28 21:42:38 - OK - https://www.google.com - Tiempo: 0.44s
+2026-04-28 21:43:38.799043 - 2026-04-28 21:43:38 - OK - https://www.google.com - Tiempo: 0.47s
+2026-04-28 21:44:39.316504 - 2026-04-28 21:44:39 - OK - https://www.google.com - Tiempo: 0.51s
